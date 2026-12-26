@@ -69706,3 +69706,76 @@
 2026-12-12 22:21:00,062 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00488478000102-1-000213/2023
 2026-12-12 22:21:17,589 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00396895000125-1-000561/2023
 2026-12-12 22:22:51,417 - logger_coletaAPI - ERROR - Erro ao obter contrato: 26994558000123-1-000074/2022
+2026-12-26 07:56:27,985 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 1, da data inicial 20210102 e data final 20220101
+2026-12-26 07:56:47,829 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 2, da data inicial 20210102 e data final 20220101
+2026-12-26 07:57:06,666 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 3, da data inicial 20210102 e data final 20220101
+2026-12-26 07:57:25,661 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 4, da data inicial 20210102 e data final 20220101
+2026-12-26 07:57:43,836 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 5, da data inicial 20210102 e data final 20220101
+2026-12-26 07:58:02,000 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 6, da data inicial 20210102 e data final 20220101
+2026-12-26 07:58:20,162 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 7, da data inicial 20210102 e data final 20220101
+2026-12-26 07:58:37,974 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 8, da data inicial 20210102 e data final 20220101
+2026-12-26 07:58:55,808 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 9, da data inicial 20210102 e data final 20220101
+2026-12-26 07:59:15,176 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 10, da data inicial 20210102 e data final 20220101
+2026-12-26 07:59:34,550 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 11, da data inicial 20210102 e data final 20220101
+2026-12-26 07:59:53,581 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 12, da data inicial 20210102 e data final 20220101
+2026-12-26 08:00:11,581 - logger_coletaAPI - ERROR - Nao foi possivel fazer o requeste da pagina: 13, da data inicial 20210102 e data final 20220101
+2026-12-26 08:01:21,296 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-000962/2021
+2026-12-26 08:01:40,965 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394502000144-1-000136/2021
+2026-12-26 08:01:54,130 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001017/2021
+2026-12-26 08:02:24,582 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001058/2021
+2026-12-26 08:02:48,262 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000108/2021
+2026-12-26 08:04:17,463 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001314/2021
+2026-12-26 08:05:18,892 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00396895000125-1-000015/2021
+2026-12-26 08:06:05,136 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001552/2021
+2026-12-26 08:06:09,697 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001557/2021
+2026-12-26 08:06:20,269 - logger_coletaAPI - ERROR - Erro ao obter contrato: 86900545000170-1-000006/2021
+2026-12-26 08:06:25,165 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000171/2021
+2026-12-26 08:06:44,081 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000196/2021
+2026-12-26 08:06:51,265 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000185/2021
+2026-12-26 08:06:56,475 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001612/2021
+2026-12-26 08:06:58,184 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000211/2021
+2026-12-26 08:06:59,894 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000195/2021
+2026-12-26 08:07:04,459 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000196/2021
+2026-12-26 08:07:09,019 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394502000144-1-000298/2021
+2026-12-26 08:07:16,973 - logger_coletaAPI - ERROR - Erro ao obter contrato: 26474056000171-1-000016/2021
+2026-12-26 08:07:19,686 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000217/2021
+2026-12-26 08:07:26,753 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000223/2021
+2026-12-26 08:07:30,755 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000225/2021
+2026-12-26 08:07:58,060 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000229/2021
+2026-12-26 08:08:00,922 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000219/2021
+2026-12-26 08:08:06,048 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000220/2021
+2026-12-26 08:08:50,701 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000237/2021
+2026-12-26 08:09:06,212 - logger_coletaAPI - ERROR - Erro ao obter contrato: 04898488000177-1-000006/2021
+2026-12-26 08:09:24,176 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001825/2021
+2026-12-26 08:09:43,799 - logger_coletaAPI - ERROR - Erro ao obter contrato: 01678363000143-1-000001/2021
+2026-12-26 08:10:22,487 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001890/2021
+2026-12-26 08:11:11,555 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000280/2021
+2026-12-26 08:11:28,983 - logger_coletaAPI - ERROR - Erro ao obter contrato: 15126437000143-1-000261/2021
+2026-12-26 08:11:51,695 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00105650000100-1-000003/2021
+2026-12-26 08:11:59,147 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001981/2021
+2026-12-26 08:12:01,060 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001982/2021
+2026-12-26 08:12:06,412 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-001983/2021
+2026-12-26 08:12:26,819 - logger_coletaAPI - ERROR - Erro ao obter contrato: 37115375000107-1-000002/2021
+2026-12-26 08:12:30,255 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-002040/2021
+2026-12-26 08:12:36,660 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-002045/2021
+2026-12-26 08:12:39,569 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-002047/2021
+2026-12-26 08:13:10,088 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000311/2021
+2026-12-26 08:13:14,695 - logger_coletaAPI - ERROR - Erro ao obter contrato: 04898488000177-1-000012/2021
+2026-12-26 08:13:25,108 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-002097/2021
+2026-12-26 08:15:12,708 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000327/2021
+2026-12-26 08:16:25,295 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000342/2021
+2026-12-26 08:16:56,051 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000354/2021
+2026-12-26 08:18:42,231 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000363/2021
+2026-12-26 08:18:59,977 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394429000100-1-000368/2021
+2026-12-26 08:19:05,597 - logger_coletaAPI - ERROR - Erro ao obter contrato: 01263896000164-1-000158/2021
+2026-12-26 08:19:29,350 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394460000141-1-000170/2021
+2026-12-26 08:19:34,990 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394494000136-1-000076/2021
+2026-12-26 08:19:36,704 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394494000136-1-000077/2021
+2026-12-26 08:19:38,416 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00348003000110-1-000380/2021
+2026-12-26 08:19:50,068 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394494000136-1-000080/2021
+2026-12-26 08:19:56,391 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394494000136-1-000081/2021
+2026-12-26 08:20:21,273 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394494000136-1-000083/2021
+2026-12-26 08:22:15,375 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394452000103-1-002410/2021
+2026-12-26 08:22:18,796 - logger_coletaAPI - ERROR - Erro ao obter contrato: 00394684000153-1-000028/2021
+2026-12-26 08:23:24,095 - logger_coletaAPI - ERROR - Erro ao obter contrato: 33787094000140-1-000036/2021
+2026-12-26 08:23:36,017 - logger_coletaAPI - ERROR - Erro ao obter contrato: 42150664000187-1-000004/2021
